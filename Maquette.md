@@ -1,7 +1,5 @@
-# **Maquette**
-
-## partie zoning
-### Pages :
+# partie zoning
+## Pages :
 
 ### 1. Accueil
 * 1.1. Présentation
