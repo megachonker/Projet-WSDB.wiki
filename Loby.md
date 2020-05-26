@@ -1,0 +1,1 @@
+L'idée  est qu'un loby est une uri unique soeul un admin   peut générer des  loby,  un  loby accepte que 2 joueur
